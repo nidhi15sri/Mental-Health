@@ -23,9 +23,9 @@ body {
 }
 
 .win1 h1 {
-  font-size: 10em;
+  font-size: 150px;
   font-family: sans-serif;
-  font-weight: 800;
+  font-weight: 100;
 }
 
 .win1 h1 span {
@@ -110,9 +110,9 @@ body {
 
 .win2 h1 {
   text-align: center;
-  padding: 1em 0 0 0.5em;
+  padding: 50px;
   color: #a3acdf;
-  font-weight: 900;
+  font-weight: 100;
 }
 
 .win2 .subheading {
